@@ -1,13 +1,17 @@
 # Sososha
 
-Responsive portfolio for an independent Paris social media and creative studio. The site uses HTML, CSS, and vanilla JavaScript with local WebP photography. Bodoni Moda and DM Sans load from Google Fonts when available, with system fallbacks.
+A static site for an independent Paris creative studio. The project uses HTML, CSS and vanilla JavaScript. Photography, Geist and the Phosphor icons are served locally. Font and icon license notices are in `assets/`.
 
-## Preview and deploy
+## Preview and publish
 
-Open `index.html` directly, or run `python -m http.server 3000` from the extracted folder and visit `http://localhost:3000`. To deploy, upload the folder contents to a static host.
+Open `index.html` or run `python -m http.server 3000` in the extracted folder, then visit `http://localhost:3000`. Upload the folder contents to the root of a static host and configure the host to serve `404.html` for missing pages.
 
-## Content and enquiries
+Update the social preview image URL in `index.html` to the full URL of `assets/hero.webp` on your published domain. The Privacy and Terms links open sections in `website-info.html`.
 
-- The four projects are illustrative creative concepts. Edit their cards in `index.html` and their reader copy in `app.js`.
-- The enquiry form validates the required fields and shows a review. Visitors can copy the enquiry or open it in their email app to send to `contact@so-sosha.com`. The site has no submission backend.
-- Motion follows the visitor’s reduced-motion setting. Without JavaScript, navigation, accordions, and the direct email link remain available.
+## Portfolio and contact
+
+Concept titles, photographs and descriptions are in `index.html`. Each concept opens in a reader with previous and next controls. The concept descriptions remain available as expandable articles when JavaScript is disabled.
+
+The enquiry form validates and reviews details in the browser. Visitors can copy the text or open a draft to `contact@so-sosha.com` and send it from their own email app.
+
+Site motion follows the visitor’s reduced motion preference.
